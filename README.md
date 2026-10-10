@@ -8,14 +8,16 @@
 
 Predicting Human Scanpaths in Visual Question Answering，CVPR 2021
 
-未来要读
+## 未来要读
 
-Multimodal Data Comprehension: Understanding How Visual-Textual Chains of Information Influence Data Interpretation, IEEE 2026 **best paper**
+### Multimodal Data Comprehension: Understanding How Visual-Textual Chains of Information Influence Data Interpretation, IEEE 2026 **best paper**
 
-Contrastive Language-Image Pretrained Models are Zero-Shot Human Scanpath Predictors，IEEE 2026
+先可视化链促进了假设驱动的探索性理解 ，而文本优先链则产生类似于框架效应的确认性理解 ，其中可视化用来强化和确认文本中得出的观察。
 
-Gaze Scanpath Transformer: Predicting Visual Search Target by Spatiotemporal Semantic Modeling of Gaze Scanpath，IEEE 2024
+### Contrastive Language-Image Pretrained Models are Zero-Shot Human Scanpath Predictors，IEEE 2026
 
-Scanpath Prediction via Utilizing Peripheral Information of the Human Visual System，ICME 2025
+### Gaze Scanpath Transformer: Predicting Visual Search Target by Spatiotemporal Semantic Modeling of Gaze Scanpath，IEEE 2024
 
-Few-shot Personalized Scanpath Prediction，CVPR 2025
+### Scanpath Prediction via Utilizing Peripheral Information of the Human Visual System，ICME 2025
+
+### Few-shot Personalized Scanpath Prediction，CVPR 2025
