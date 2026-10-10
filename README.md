@@ -10,6 +10,7 @@ Predicting Human Scanpaths in Visual Question Answering，CVPR 2021
 
 未来要读
 
+Multimodal Data Comprehension: Understanding How Visual-Textual Chains of Information Influence Data Interpretation, IEEE 2026 **best paper**
 
 Contrastive Language-Image Pretrained Models are Zero-Shot Human Scanpath Predictors，IEEE 2026
 
