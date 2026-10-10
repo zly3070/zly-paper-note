@@ -1,2 +1,20 @@
-# zly-paper-note
-where I record paper reading notes, summaries, and research logs, synced across devices.
+如果说时序狭义上来说就是足够长的因推导出一定的果
+那么可不可以采用 BERT 风格的训练，把时序里的某些词随机遮住（换成 [MASK]），让模型去猜。
+不过，反向的时候能否理解？
+
+反向推理时可不可以有种扩散的感觉
+
+把坐标离散化成网络，让训练数据和预测变得不那么稀疏，更接近语言任务，然后使用类似scheduled sampling的思路来改进；网格化是没关系的，因为本身eye fixation就类似一个大网格
+
+Predicting Human Scanpaths in Visual Question Answering，CVPR 2021
+
+未来要读
+
+
+Contrastive Language-Image Pretrained Models are Zero-Shot Human Scanpath Predictors，IEEE 2026
+
+Gaze Scanpath Transformer: Predicting Visual Search Target by Spatiotemporal Semantic Modeling of Gaze Scanpath，IEEE 2024
+
+Scanpath Prediction via Utilizing Peripheral Information of the Human Visual System，ICME 2025
+
+Few-shot Personalized Scanpath Prediction，CVPR 2025
