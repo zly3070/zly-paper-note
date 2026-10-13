@@ -7,6 +7,7 @@
 把坐标离散化成网络，让训练数据和预测变得不那么稀疏，更接近语言任务，然后使用类似scheduled sampling的思路来改进；网格化是没关系的，因为本身eye fixation就类似一个大网格
 
 ### Predicting Human Scanpaths in Visual Question Answering，CVPR 2021
+完整读完文章，感觉相当不错，哈哈有点初入门道了呀
 1. 替换 Conv-LSTM
 2. 为 VQAModel 增加 Reasoning 头
 
