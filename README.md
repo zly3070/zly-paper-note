@@ -13,7 +13,25 @@
 
 ** 但是至今也还是没进入文本和图表回看的步骤，这应该会是将来的方向 **
 
-## 未来要读
+### 我再思考了一下，好像目前纠结于这个什么什么模型架构没啥用，到头了已经，再多也是修修补补。我要把更多的注意力集中到不同模态间的回看，要证明这种拟人的阅读理解方法有利于模型读图
+
+如果简单来说，可以看成是输入时候多模态的混合、reasoning 时怎样组织多模态的信息
+
+## 未来要读-关于多模态的回看，机器阅读理解新方式
+
+### Hierarchical Question-Image Co-Attention for Visual Question Answering，NeurIPS 2016
+
+### Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
+
+### Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
+
+### ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement，EMNLP 2025
+
+### ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding，ICML 2025
+
+### Qwen Look Again: Guiding Vision-Language Reasoning Models to Re-attention Visual Information，2025
+
+/*
 
 ### Multimodal Data Comprehension: Understanding How Visual-Textual Chains of Information Influence Data Interpretation, IEEE 2026 **best paper**
 
@@ -32,3 +50,5 @@
 ### Scanpath Prediction via Utilizing Peripheral Information of the Human Visual System，ICME 2025
 
 ### Few-shot Personalized Scanpath Prediction，CVPR 2025
+
+*/
