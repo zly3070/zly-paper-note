@@ -21,6 +21,8 @@
 
 ### Hierarchical Question-Image Co-Attention for Visual Question Answering，NeurIPS 2016
 
+word-level -> phrase-level -> question-level; 在不同的层次下和图表做co-attention，效果显著的好！
+
 ### Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
 
 ### Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
