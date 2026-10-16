@@ -20,6 +20,7 @@
 ### Contrastive Language-Image Pretrained Models are Zero-Shot Human Scanpath Predictors，IEEE 2026
 
 零样本的Clip，被直接用在眼动路径预测上，不可思议
+人类眼动的关注点，最初受自下而上的视觉特征影响，随后受自上而下的任务分化
 
 ### Gaze Scanpath Transformer: Predicting Visual Search Target by Spatiotemporal Semantic Modeling of Gaze Scanpath，IEEE 2024
 
