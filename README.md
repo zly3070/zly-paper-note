@@ -23,6 +23,10 @@
 
 word-level -> phrase-level -> question-level; 在不同的层次下和图表做co-attention，效果显著的好！
 
+t长的每个token与其后s:1~3长度的token做一维卷积，经过max-pooling，即提取反应最强烈的词组词义，再送入LSTM，输出t长的上下文特征，q_ts 表示问题（q）在第 t 个时间步（t）上的句子级（s）特征
+
+一个很标准的协同注意力架构，在不同模态中融合了互相的信息
+
 ### Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
 
 ### Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
