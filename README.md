@@ -25,6 +25,8 @@ word-level -> phrase-level -> question-level; 在不同的层次下和图表做c
 
 关于交叉注意力的范式是极好的，平行注意力还是交替注意力？谁知道呢？
 
+交替注意力大概是最早实现多模态间回看的架构，但是硬性要求了跨模态交互的顺序，没能达到自适应，或许我可以自己跑下来判断模型是否有交替地理解起来。
+
 ### Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
 
 ### Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
