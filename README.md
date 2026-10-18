@@ -21,11 +21,15 @@
 
 ### Hierarchical Question-Image Co-Attention for Visual Question Answering，NeurIPS 2016
 
+一个很标准的协同注意力架构，在不同模态中融合了互相的信息
+
 word-level -> phrase-level -> question-level; 在不同的层次下和图表做co-attention，效果显著的好！
 
 t长的每个token与其后s:1~3长度的token做一维卷积，经过max-pooling，即提取反应最强烈的词组词义，再送入LSTM，输出t长的上下文特征，q_ts 表示问题（q）在第 t 个时间步（t）上的句子级（s）特征
 
-一个很标准的协同注意力架构，在不同模态中融合了互相的信息
+关于交叉注意力的范式是极好的，平行注意力还是交替注意力？谁知道呢？
+
+交替注意力大概是最早实现多模态间回看的架构，但是硬性要求了跨模态交互的顺序，没能达到自适应，或许我可以自己跑下来判断模型是否有交替地理解起来。
 
 ### Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
 
