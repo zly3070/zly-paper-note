@@ -19,7 +19,7 @@
 
 ## 未来要读-关于多模态的回看，机器阅读理解新方式
 
-### Hierarchical Question-Image Co-Attention for Visual Question Answering，NeurIPS 2016
+Hierarchical Question-Image Co-Attention for Visual Question Answering，NeurIPS 2016
 
 一个很标准的协同注意力架构，在不同模态中融合了互相的信息
 
@@ -31,32 +31,29 @@ t长的每个token与其后s:1~3长度的token做一维卷积，经过max-poolin
 
 交替注意力大概是最早实现多模态间回看的架构，但是硬性要求了跨模态交互的顺序，没能达到自适应，或许我可以自己跑下来判断模型是否有交替地理解起来。
 
-### Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
+Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
 
-### Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
+Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
 
-### ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement，EMNLP 2025
+ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement，EMNLP 2025
 
-### ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding，ICML 2025
+ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding，ICML 2025
 
-### Qwen Look Again: Guiding Vision-Language Reasoning Models to Re-attention Visual Information，2025
+Qwen Look Again: Guiding Vision-Language Reasoning Models to Re-attention Visual Information，2025
 
-Reading information graphics: The role of spatial contiguity and dual attentional guidance，2009：通过眼动研究文字与图形的布局、阅读引导如何影响信息整合。它提示你，图文距离、对应关系、阅读顺序都可以成为实验变量。
+Reading information graphics: The role of spatial contiguity and dual attentional guidance，2009：
+
+通过眼动研究文字与图形的布局、阅读引导如何影响信息整合。它提示你，图文距离、对应关系、阅读顺序都可以成为实验变量。
 
 Gaze-Driven Adaptive Interventions for Magazine-Style Narrative Visualizations，2019：当读者读到某句话时，动态高亮图表里的相关数据。对可视化素养较低的人群，干预改善了表现。它提示一个很合适的建模单位：原文中的句子或短语 ↔ 图表中的证据区域。
 
 另外，截至这次检索，2026 年还有两个需要跟进的近邻预印本：GazeVLM 研究通过显式注视动作控制模型内部视觉关注；EviViT 利用人类搜索过程，在冻结基础模型的情况下学习去哪里获取细节。注意，前者的训练轨迹包含教师模型生成的数据，后者的人类搜索记录主要是鼠标、缩放等交互，都不能直接称为真实眼动。
 
-** summury **：在相同计算预算下，根据视觉证据自适应回读原文，能否比只回看图片、简单重复问题和固定图文交替，更有效地改善理解与纠错？
+**summury** ：在相同计算预算下，根据视觉证据自适应回读原文，能否比只回看图片、简单重复问题和固定图文交替，更有效地改善理解与纠错？
 
 
-/*
-
-### Multimodal Data Comprehension: Understanding How Visual-Textual Chains of Information Influence Data Interpretation, IEEE 2026 **best paper**
-
-先可视化链促进了假设驱动的探索性理解 ，而文本优先链则产生类似于框架效应的确认性理解 ，其中可视化用来强化和确认文本中得出的观察。
-
-### Contrastive Language-Image Pretrained Models are Zero-Shot Human Scanpath Predictors，IEEE 2026
+ <!--
+ ### Contrastive Language-Image Pretrained Models are Zero-Shot Human Scanpath Predictors，IEEE 2026
 
 零样本的Clip，被直接用在眼动路径预测上，不可思议
 
@@ -70,4 +67,9 @@ Gaze-Driven Adaptive Interventions for Magazine-Style Narrative Visualizations�
 
 ### Few-shot Personalized Scanpath Prediction，CVPR 2025
 
-*/
+-->
+
+### Multimodal Data Comprehension: Understanding How Visual-Textual Chains of Information Influence Data Interpretation, IEEE 2026 **best paper**
+
+先可视化链促进了假设驱动的探索性理解 ，而文本优先链则产生类似于框架效应的确认性理解 ，其中可视化用来强化和确认文本中得出的观察。
+
