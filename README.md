@@ -33,6 +33,12 @@ t长的每个token与其后s:1~3长度的token做一维卷积，经过max-poolin
 
 Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
 
+**MAC**单元被设计成是捕捉一个基础但通用的推理步骤的内部运作，单元将内存与控制分离
+
+<img width="1337" height="989" alt="mac" src="https://github.com/user-attachments/assets/2edbc149-43b2-4b4d-929b-ede9fc98b783" />
+
+给定一个知识库 K（VQA 中是一张图片）和一个任务描述 q（VQA 中是问题），模型会推断出分解为一系列推理操作 p ，这些操作与知识库交互，通过迭代聚合和操作信息来完成当前任务。
+
 Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
 
 ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement，EMNLP 2025
