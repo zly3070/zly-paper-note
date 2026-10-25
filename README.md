@@ -49,7 +49,9 @@ Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
 
 <img width="2042" height="677" alt="cuh" src="https://github.com/user-attachments/assets/b6df627c-1456-46ad-84f0-0311696d3b90" />
 
-输出 ci -- 该时刻专注的词，（软关注，加权）
+控制单元输出 ci -- 该时刻专注的词，（软关注，加权），放在今天即是需要寻找的目标在问题文本中的体现--一个查询
+
+
  
 Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
 
