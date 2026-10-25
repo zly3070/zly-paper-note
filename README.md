@@ -51,7 +51,9 @@ Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
 
 控制单元输出 ci -- 该时刻专注的词，（软关注，加权），放在今天即是需要寻找的目标在问题文本中的体现--一个查询
 
+之后的结构大差不差了，但其实设计的细节还是有的，这里篇幅限制，不再赘述
 
+值得注意的是，可能是年代比较久远了，原文中也说对于有一系列固定答案集合的 CLEVR 数据集（封闭集合），输出单元只是分类器，无法应对开放答案。
  
 Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
 
