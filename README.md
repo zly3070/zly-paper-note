@@ -25,7 +25,7 @@ Hierarchical Question-Image Co-Attention for Visual Question Answering，NeurIPS
 
 word-level -> phrase-level -> question-level; 在不同的层次下和图表做co-attention，效果显著的好！
 
-t长的每个token与其后s:1~3长度的token做一维卷积，经过max-pooling，即提取反应最强烈的词组词义，再送入LSTM，输出t长的上下文特征，q_ts 表示问题（q）在第 t 个时间步（t）上的句子级（s）特征
+t 长的每个 token 与其后 s:1~3 长度的token做一维卷积，经过 max-pooling，即提取反应最强烈的词组词义，再送入 LSTM，输出 t 长的上下文特征，q_ts 表示问题（q）在第 t 个时间步（t）上的句子级（s）特征
 
 关于交叉注意力的范式是极好的，平行注意力还是交替注意力？谁知道呢？
 
@@ -33,12 +33,24 @@ t长的每个token与其后s:1~3长度的token做一维卷积，经过max-poolin
 
 Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
 
-**MAC**单元被设计成是捕捉一个基础但通用的推理步骤的内部运作，单元将内存与控制分离
+**MAC** 单元被设计成是捕捉一个基础但通用的推理步骤的内部运作，单元将内存与控制分离
 
 <img width="1337" height="989" alt="mac" src="https://github.com/user-attachments/assets/2edbc149-43b2-4b4d-929b-ede9fc98b783" />
 
 给定一个知识库 K（VQA 中是一张图片）和一个任务描述 q（VQA 中是问题），模型会推断出分解为一系列推理操作 p ，这些操作与知识库交互，通过迭代聚合和操作信息来完成当前任务。
 
+词嵌入进入 biLSTM（双向长短期记忆网络）， 拼成 2d 的 q = [cw1, cws]，代表一整句话的问题表示。
+
+之后对于每一步 i = 1,...,p，问题 q 通过一个线性变化转换为每一步对应的问题表示 qi。
+
+𝒒𝒊 = Wi_d×2d * ​q+bi_d
+
+对于图像，先进入冻结的 ResNet101，提取中间层 conv4，再经过两层简单的 CNN 压缩成 d 维，获得最终图像表示---知识库 K^H*W*d = {k^d_h,w | h,w=1,1 -> H,W }
+
+<img width="2042" height="677" alt="cuh" src="https://github.com/user-attachments/assets/b6df627c-1456-46ad-84f0-0311696d3b90" />
+
+输出 ci -- 该时刻专注的词，（软关注，加权）
+ 
 Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
 
 ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement，EMNLP 2025
