@@ -75,6 +75,8 @@ Gaze-Driven Adaptive Interventions for Magazine-Style Narrative Visualizations�
 
 所以目标应当是设定一个回看指标？还是做修改？加模块减模块这种？
 
+在 VLM 这种场景中，动作的同时去思考，回看？
+
  <!--
  ### Contrastive Language-Image Pretrained Models are Zero-Shot Human Scanpath Predictors，IEEE 2026
 
