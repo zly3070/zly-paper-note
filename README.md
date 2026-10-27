@@ -61,6 +61,10 @@ Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
 
 这个工作提出了由显著的视觉刺激如高对比度颜色驱动的自下而上注意力（free-viewing）和由上层思维理解任务所驱动的自上而下注意力(task-driven)。目前大多数模型集中在前者，与 free-viewing 相比，task-driven 在同一个理解任务上的 scanpath 更加连贯，在不同任务间差异很大。Temporal information 时序信息 and individual-specific behaviors 个体特定行为 are still missing from task-driven-saliency maps. 
 
+<img width="500" height="319" alt="chi25-46-fig1" src="https://github.com/user-attachments/assets/b613cc09-f5b3-4c51-856a-6105012a7bdf" />
+
+**also tackling the limitations of human cognition in chart question answering.**这句话很有意思，模型要预测人的扫描路径，就必须把“人会受这些认知限制（工作记忆有限、注意力有限、感知偏差、推理负荷、先验知识影响）影响”这件事建模进去。
+
 ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement，EMNLP 2025
 
 ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding，ICML 2025
