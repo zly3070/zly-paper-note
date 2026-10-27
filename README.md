@@ -57,6 +57,8 @@ Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
  
 Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
 
+这个很像啊很像
+
 ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement，EMNLP 2025
 
 ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding，ICML 2025
