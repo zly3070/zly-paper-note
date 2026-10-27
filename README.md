@@ -73,6 +73,7 @@ Gaze-Driven Adaptive Interventions for Magazine-Style Narrative Visualizations�
 
 **summury** ：在相同计算预算下，根据视觉证据自适应回读原文，能否比只回看图片、简单重复问题和固定图文交替，更有效地改善理解与纠错？
 
+所以目标应当是设定一个回看指标？还是做修改？加模块减模块这种？
 
  <!--
  ### Contrastive Language-Image Pretrained Models are Zero-Shot Human Scanpath Predictors，IEEE 2026
