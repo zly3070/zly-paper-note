@@ -65,6 +65,8 @@ Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
 
 **also tackling the limitations of human cognition in chart question answering.**这句话很有意思，模型要预测人的扫描路径，就必须把“人会受这些认知限制（工作记忆有限、注意力有限、感知偏差、推理负荷、先验知识影响）影响”这件事建模进去。
 
+眼动的基本原理基本就是--模型根据观察存储在内存中的图表获得的信息，对下一个子任务做出决策，每个子任务控制像素级的眼球运动，并从凝视的中央视野区域获取信息。
+
 ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement，EMNLP 2025
 
 ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding，ICML 2025
