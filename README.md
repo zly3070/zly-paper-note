@@ -67,6 +67,8 @@ Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
 
 眼动的基本原理基本就是--模型根据观察存储在内存中的图表获得的信息，对下一个子任务做出决策，每个子任务控制像素级的眼球运动，并从凝视的中央视野区域获取信息。
 
+**we propose a hierarchical control architecture for modeling**,又是这个！它体现了人类如何将复杂任务拆分成更易解决的子任务。机器学习社区在各类运动控制领域实现层级架构方面的前景性进展显示了其在眼动控制方面的潜力。This particular hierarchical architecture is composed of a high-level cognitive controller for deciding subtasks and a low-level oculomotor controller for moving the gaze. The cognitive controller is powered by large language models (LLMs) [1] for understanding the task, analyzing the information obtained, and selecting operations for collecting information from the chart. In the oculomotor control, the approach employs deep reinforcement learning (RL) [59], training RL agents for each operation to perform detail-level gaze movements.
+
 ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement，EMNLP 2025
 
 ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding，ICML 2025
