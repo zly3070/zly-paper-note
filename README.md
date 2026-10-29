@@ -104,7 +104,7 @@ Gaze-Driven Adaptive Interventions for Magazine-Style Narrative Visualizations�
 
 ### Few-shot Personalized Scanpath Prediction，CVPR 2025
 
- 视觉神经解码、fMRI 重建视觉、BCI 视觉皮层刺激---如果能通过 fMRI 来重建视觉，一定也能通过读取信号来还原出脑内读到的东西，这样子就有可能。
+ 视觉神经解码、fMRI 重建视觉、BCI 视觉皮层刺激---如果能通过 fMRI 来重建视觉，一定也能通过读取信号来还原出脑内读到的东西，这样子就有可能。反向的过程或许可以通过经颅聚焦超声（tFUS）
 
 -->
 
