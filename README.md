@@ -106,6 +106,13 @@ Gaze-Driven Adaptive Interventions for Magazine-Style Narrative Visualizations�
 
  视觉神经解码、fMRI 重建视觉、BCI 视觉皮层刺激---如果能通过 fMRI 来重建视觉，一定也能通过读取信号来还原出脑内读到的东西，这样子就有可能。反向的过程或许可以通过经颅聚焦超声（tFUS）
 
+ 校准 retinotopic 地图
+  → 图像经前端模型转成皮层激活图
+  → 激活图经逆映射落到电极
+  → 每个电极经校准模型转成刺激参数
+  → 实时输出到高密度电极阵列
+  → 多区域协同（V1/V4/V5）写入特征流
+
 -->
 
 ### Multimodal Data Comprehension: Understanding How Visual-Textual Chains of Information Influence Data Interpretation, IEEE 2026 **best paper**
