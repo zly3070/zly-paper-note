@@ -75,6 +75,8 @@ ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding
 
 Qwen Look Again: Guiding Vision-Language Reasoning Models to Re-attention Visual Information，2025
 
+EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
+
 Reading information graphics: The role of spatial contiguity and dual attentional guidance，2009：
 
 通过眼动研究文字与图形的布局、阅读引导如何影响信息整合。它提示你，图文距离、对应关系、阅读顺序都可以成为实验变量。
