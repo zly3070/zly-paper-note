@@ -57,17 +57,19 @@ Compositional Attention Networks for Machine Reasoning，MAC，ICLR 2018
  
 Chartist: Task-driven Eye Movement Control for Chart Reading，CHI 2025
 
-这个很像啊很像
-
-这个工作提出了由显著的视觉刺激如高对比度颜色驱动的自下而上注意力（free-viewing）和由上层思维理解任务所驱动的自上而下注意力(task-driven)。目前大多数模型集中在前者，与 free-viewing 相比，task-driven 在同一个理解任务上的 scanpath 更加连贯，在不同任务间差异很大。Temporal information 时序信息 and individual-specific behaviors 个体特定行为 are still missing from task-driven-saliency maps. 
+这个很像啊很像（具体指的是什么我已经忘记了。。。），这个工作提出了由显著的视觉刺激如高对比度颜色驱动的自下而上注意力（free-viewing）和由上层思维理解任务所驱动的自上而下注意力(task-driven)。目前大多数模型集中在前者，与 free-viewing 相比，task-driven 在同一个理解任务上的 scanpath 更加连贯，在不同任务间差异很大。Temporal information 时序信息 and individual-specific behaviors 个体特定行为 are still missing from task-driven-saliency maps. 
 
 <img width="500" height="319" alt="chi25-46-fig1" src="https://github.com/user-attachments/assets/b613cc09-f5b3-4c51-856a-6105012a7bdf" />
 
-**also tackling the limitations of human cognition in chart question answering**这句话很有意思，模型要预测人的扫描路径，就必须把“人会受这些认知限制（工作记忆有限、注意力有限、感知偏差、推理负荷、先验知识影响）影响”这件事建模进去。
+**also tackling the limitations of human cognition in chart question answering** 这句话很有意思，模型要预测人的扫描路径，就必须把“人会受这些认知限制（工作记忆有限、注意力有限、感知偏差、推理负荷、先验知识影响）影响”这件事建模进去。
 
 眼动的基本原理基本就是--模型根据观察存储在内存中的图表获得的信息，对下一个子任务做出决策，每个子任务控制像素级的眼球运动，并从凝视的中央视野区域获取信息。
 
-**we propose a hierarchical control architecture for modeling**,又是这个！它体现了人类如何将复杂任务拆分成更易解决的子任务。机器学习社区在各类运动控制领域实现层级架构方面的前景性进展显示了其在眼动控制方面的潜力。This particular hierarchical architecture is composed of a high-level cognitive controller for deciding subtasks and a low-level oculomotor controller for moving the gaze. The cognitive controller is powered by large language models (LLMs) [1] for understanding the task, analyzing the information obtained, and selecting operations for collecting information from the chart. In the oculomotor control, the approach employs deep reinforcement learning (RL) [59], training RL agents for each operation to perform detail-level gaze movements.
+**we propose a hierarchical control architecture for modeling** ,又是这个！它体现了人类如何将复杂任务拆分成更易解决的子任务。机器学习社区在各类运动控制领域实现层级架构方面的前景性进展显示了其在眼动控制方面的潜力。This particular hierarchical architecture is composed of a high-level cognitive controller for deciding subtasks and a low-level oculomotor controller for moving the gaze. The cognitive controller is powered by large language models (LLMs) [1] for understanding the task, analyzing the information obtained, and selecting operations for collecting information from the chart. In the oculomotor control, the approach employs deep reinforcement learning (RL) [59], training RL agents for each operation to perform detail-level gaze movements.
+
+工作流程大概就是搜索文本标签，寻找图形标记，读取相关值，当内存中的信息足以应对任务时，凝视运动可以停止，给出答案。
+
+这篇我有点没看明白，仿佛是越贴近现代的论文，就越会隐藏其模型在架构上的实现细节。
 
 ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement，EMNLP 2025
 
