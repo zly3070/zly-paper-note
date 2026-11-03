@@ -76,9 +76,10 @@ ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Atten
 none...
 
 ### 这里非常有问题，体现出模型并没有学会 order，只是在做对现有数据的拟合
+
 <img width="624" height="209" alt="img_v3_02173_e9845de1-d535-42bd-ab2d-fe98beff137g" src="https://github.com/user-attachments/assets/15a1a473-d916-46b4-bcac-90143a4d3723" />
 
-
+### 面对这个，我完全没有办法，不知道怎么继续做
 
 ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding，ICML 2025
 
