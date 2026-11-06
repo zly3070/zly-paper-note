@@ -88,7 +88,11 @@ ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding
 
 Qwen Look Again: Guiding Vision-Language Reasoning Models to Re-attention Visual Information，2025
 
-得好好看看这篇，或说我已经好久没有看到有启发性的文章了，不过本身读的也比较少
+得好好看看这篇，或说我已经好久没有看到有启发性的文章了，不过本身读的也比较少。
+
+studies show that the hallucinations in VLMs are related to the language priors accumulated during the VLM's generation process. 研究发现，VLM的幻觉来自其在生成过程中产生的语言先验。
+
+Caption Hallucination Assessment with Image Relevance **CHAIR** 图像相关性描述幻觉评估
 
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
