@@ -88,6 +88,8 @@ ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding
 
 Qwen Look Again: Guiding Vision-Language Reasoning Models to Re-attention Visual Information，2025
 
+得好好看看这篇，或说我已经好久没有看到有启发性的文章了，不过本身读的也比较少
+
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
 Reading information graphics: The role of spatial contiguity and dual attentional guidance，2009：
