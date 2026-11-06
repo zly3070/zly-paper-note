@@ -83,6 +83,8 @@ none...
 
 ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding，ICML 2025
 
+好吧  这篇文章我还是被他的名字欺骗了，就是增强了相关区域的自下而上的显著性，没有在时序上有任何工作
+我觉得这种显著应该自然发生在模型的内部，但是很奇怪却没有
 
 Qwen Look Again: Guiding Vision-Language Reasoning Models to Re-attention Visual Information，2025
 
