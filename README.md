@@ -94,12 +94,19 @@ studies show that the hallucinations in VLMs are related to the language priors 
 
 Caption Hallucination Assessment with Image Relevance **CHAIR** 图像相关性描述幻觉评估
 
+Hallucination in VLMs 来源于推理过程中，文本相关的内容逐渐稀释了视觉内容，导致了语法上连贯但是视觉上不切实际的内容。这种问题在 VLRMs 即视觉语言推理模型中显得更加突出、显著。直观的想法是利用文本提示词比如 “Look at the image agein” 来迫使模型去回想和抑制幻觉。
+
+<img width="404" height="235" alt="image" src="https://github.com/user-attachments/assets/c7724d01-3eb2-4025-aef7-01c5e6ca1a33" />
+
+但是可以看到 with text-only reflection 的幻觉并没有减轻，之后论文中的图片还继续研究了视觉 token 的平均权重会随着推理过程减少，即使有显示地指明模型输出回想步骤也没有帮助提升视觉权重的占比。
+
+所以提出使用强化学习的 Qwen-LookAgain 来减轻幻觉和提升正确率。强化学习指导模型自发地inrush视觉-文本的回想过程，强迫它重聚注意力到视觉信息来纠正推理中的错误。
+
+首先使用了 BRPO，一种基于规则的强化学习方法来训练 Qwen2.5-VL-7B-Instruct 生成 n 步的反思 on its own，得到 Qwen-Zero。值得注意的是，Zero 会自发地生成多个不同角度的多步反思，随着训练迭代，这些反思会变得更加简洁。Qwen-Zero被用于构建Qwen-Zero-40k这个模型，一个有反思的推理数据集，which undergoes human verification and correction.然后正式的证明随着 token 生成，VLM 对于视觉信息的注意力会下降。
+
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
 Reading information graphics: The role of spatial contiguity and dual attentional guidance，2009：
-
-
-
 
 通过眼动研究文字与图形的布局、阅读引导如何影响信息整合。它提示你，图文距离、对应关系、阅读顺序都可以成为实验变量。
 
