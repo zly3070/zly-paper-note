@@ -113,6 +113,8 @@ Gaze-Driven Adaptive Interventions for Magazine-Style Narrative Visualizations�
 
 在 VLM 这种场景中，动作的同时去思考，回看？
 
+感觉有点走错方向，如果机器能把 reasoning 的步骤做好，那就可以自然的产生合适需要回看需要加深确认的路径，没有必要显示的指明此时正在干什么?
+
  <!--
  ### Contrastive Language-Image Pretrained Models are Zero-Shot Human Scanpath Predictors，IEEE 2026
 
