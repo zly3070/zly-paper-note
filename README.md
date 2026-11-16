@@ -90,6 +90,10 @@ Qwen Look Again: Guiding Vision-Language Reasoning Models to Re-attention Visual
 
 得好好看看这篇，或说我已经好久没有看到有启发性的文章了，不过本身读的也比较少。
 
+#### 所以我觉得如果能自行地补充视觉 token 的浓度，那应该都行的吧。。。
+
+最近的研究都通过一些方法来调整视觉token的权重，但大多数他们只是人工决定了何时引入，（确实，之前的有些研究是这样子的）。这里可以让模型自发决定何时重新访问视觉信息，无需依赖人类的先验知识。
+
 studies show that the hallucinations in VLMs are related to the language priors accumulated during the VLM's generation process. 研究发现，VLM的幻觉来自其在生成过程中产生的语言先验。
 
 Caption Hallucination Assessment with Image Relevance **CHAIR** 图像相关性描述幻觉评估
@@ -104,9 +108,9 @@ Hallucination in VLMs 来源于推理过程中，文本相关的内容逐渐稀�
 
 首先使用了 BRPO，一种基于规则的强化学习方法来训练 Qwen2.5-VL-7B-Instruct 生成 n 步的反思 on its own，得到 Qwen-Zero。值得注意的是，Zero 会自发地生成多个不同角度的多步反思，随着训练迭代，这些反思会变得更加简洁。Qwen-Zero被用于构建Qwen-Zero-40k这个模型，一个有反思的推理数据集，which undergoes human verification and correction.然后证实了随着 token 生成，VLM 对于视觉信息的注意力会下降。接着证明了在模型生成过程中增强视觉信息会增强对于视觉信息的注意力。（这可以很好验证上一篇文章中对于视觉区域做的处理很好的增强了正确率）接着对于 Qwen2.5-VL-7B-Instruct 并行地用两种方法，VTC 和 VTR，当 start with <REFLECTION> ，VTC 只是简单地 copy 了完整的输入图片的视觉 token 到反思的开头阶段。而 VTR 则根据上下文注意力分布，将那些具有较高注意力权重的视觉标记引导到反思过程的开始阶段。
 
-#### 所以我觉得如果能自行地补充视觉 token 的浓度，那应该都行的吧。。。
+<img width="1375" height="615" alt="qwen_la" src="https://github.com/user-attachments/assets/a4ce4c2e-a7ac-45b5-8d8e-089320146f0c" />
 
-最近的研究都通过一些方法来调整视觉token的权重，但大多数他们只是人工决定了何时引入，（确实，之前的有些研究是这样子的）。这里可以让模型自发决定何时重新访问视觉信息，无需依赖人类的先验知识。
+这张图很有效的展示了其工作流，正是如此！无论是 VTC 还是 VTR 都引入了图片 token 和 反思流程
 
 VLM hallucination stems from language priors overwhelming visual context.
 
