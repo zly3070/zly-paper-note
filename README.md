@@ -120,7 +120,13 @@ High-resolution image reconstruction with latent diffusion models from human bra
 
 这个颇有意思呀，我觉得只要能把这个过程做精准了，那么把他反向过来就有可能在人脑中复现图片。
 
-其两位作者的相关工作也可以看一下
+其两位作者的相关工作也可以看一下。
+
+<img width="550" height="173" alt="image" src="https://github.com/user-attachments/assets/875b641c-b407-47e0-89ae-ac2d0acf4ec3" />
+
+Presented images (red box, top row) and images reconstructed from fMRI signals (gray box, bottom row) for one subject (subj01).
+
+
 
 VLM hallucination stems from language priors overwhelming visual context.
 
