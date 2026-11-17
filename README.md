@@ -118,7 +118,9 @@ Hallucination in VLMs 来源于推理过程中，文本相关的内容逐渐稀�
 
 High-resolution image reconstruction with latent diffusion models from human brain activity，2023 IEEE
 
-这个颇有意思呀
+这个颇有意思呀，我觉得只要能把这个过程做精准了，那么把他反向过来就有可能在人脑中复现图片。
+
+其两位作者的相关工作也可以看一下
 
 VLM hallucination stems from language priors overwhelming visual context.
 
