@@ -114,6 +114,8 @@ Hallucination in VLMs 来源于推理过程中，文本相关的内容逐渐稀�
 
 ### 接下去我好好看看 IEEE VR 的前沿工作在干嘛
 
+#### 希望研究人怎样更自然地进入并控制虚拟世界 可以把长期目标总结成这个
+
 High-resolution image reconstruction with latent diffusion models from human brain activity，2023 IEEE
 
 这个颇有意思呀
