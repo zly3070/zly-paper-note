@@ -110,7 +110,9 @@ Hallucination in VLMs 来源于推理过程中，文本相关的内容逐渐稀�
 
 <img width="1375" height="615" alt="qwen_la" src="https://github.com/user-attachments/assets/a4ce4c2e-a7ac-45b5-8d8e-089320146f0c" />
 
-这张图很有效的展示了其工作流，正是如此！无论是 VTC 还是 VTR 都引入了图片 token 和 反思流程
+这张图很有效的展示了其工作流，正是如此！无论是 VTC 还是 VTR 都引入了图片 token 和 反思流程，这篇论文总体上说就看到这了。
+
+### 接下去我好好看看 IEEE VR 的前沿工作在干嘛
 
 VLM hallucination stems from language priors overwhelming visual context.
 
