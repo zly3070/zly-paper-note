@@ -116,7 +116,9 @@ Hallucination in VLMs 来源于推理过程中，文本相关的内容逐渐稀�
 
 #### 希望研究人怎样更自然地进入并控制虚拟世界 可以把长期目标总结成这个
 
-High-resolution image reconstruction with latent diffusion models from human brain activity，2023 IEEE
+High-resolution image reconstruction with latent diffusion models from human brain activity，2023 IEEE CVPR
+
+we attempt to tackle the above challenges by re-constructing visual images from fMRI signals using an LDM named Stable Diffusion.
 
 这个颇有意思呀，我觉得只要能把这个过程做精准了，那么把他反向过来就有可能在人脑中复现图片。
 
