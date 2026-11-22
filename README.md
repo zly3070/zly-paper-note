@@ -118,21 +118,19 @@ Hallucination in VLMs 来源于推理过程中，文本相关的内容逐渐稀�
 
 High-resolution image reconstruction with latent diffusion models from human brain activity，2023 IEEE CVPR
 
-we attempt to tackle the above challenges by re-constructing visual images from fMRI signals using an LDM named Stable Diffusion.
-
-我们尝试使用名为稳定扩散的潜在扩散模型（LDM）从 fMRI 信号中重建视觉图像。该框架基于大型数据集进行训练，具有高水平的文本转图像的生成性能。 我们的简单框架能够在无需对复杂深度学习模型进行训练或微调的情况下，以 high semantic fidelity 来重建高分辨率图像。我们还对 LDM 的每个组成部分提供生物性上的可解释性，包括正向/反向扩散过程、U-Net 以及具有不同噪声水平的潜在表征。
-
 这个颇有意思呀，我觉得只要能把这个过程做精准了，那么把他反向过来就有可能在人脑中复现图片。
 
 其两位作者的相关工作也可以看一下。
 
 <img width="550" height="173" alt="image" src="https://github.com/user-attachments/assets/875b641c-b407-47e0-89ae-ac2d0acf4ec3" />
 
-Presented images (red box, top row) and images reconstructed from fMRI signals (gray box, bottom row) for one subject (subj01).
+- Presented images (red box, top row) and images reconstructed from fMRI signals (gray box, bottom row) for one subject (subj01).
 
+we attempt to tackle the above challenges by re-constructing visual images from fMRI signals using an LDM named Stable Diffusion.
 
+我们尝试使用名为稳定扩散的潜在扩散模型（LDM）从 fMRI 信号中重建视觉图像。该框架基于大型数据集进行训练，具有高水平的文本转图像的生成性能。 我们的简单框架能够在无需对复杂深度学习模型进行训练或微调的情况下，以 high semantic fidelity 来重建高分辨率图像。我们还对 LDM 的每个组成部分提供生物性上的可解释性，包括正向/反向扩散过程、U-Net 以及具有不同噪声水平的潜在表征。
 
-VLM hallucination stems from language priors overwhelming visual context.
+重要的是，我们从神经科学视角对 LDM 的每个组成部分进行定量解释，通过将特定组成部分映射到不同的脑区。
 
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
