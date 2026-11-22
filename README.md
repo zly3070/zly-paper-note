@@ -132,6 +132,8 @@ we attempt to tackle the above challenges by re-constructing visual images from 
 
 重要的是，我们从神经科学视角对 LDM 的每个组成部分进行定量解释，通过将特定组成部分映射到不同的脑区。
 
+哦  所以这个研究的突破性就在于使用了扩散模型来做这个工作
+
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
 Reading information graphics: The role of spatial contiguity and dual attentional guidance，2009：
