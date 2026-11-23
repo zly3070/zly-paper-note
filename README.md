@@ -136,11 +136,13 @@ we attempt to tackle the above challenges by re-constructing visual images from 
 
 与受生物启发的架构如 CNN 相比，DM 与大脑之间的对应关系不那么明显
 
-fMRI经过训练的线性模型得到预测的z向量，这是fMRI的潜在表征图像，再经过一个D（图像解码器）得到粗糙的Xz粗糙的重建图像。Xz经过调整尺寸再送入ϵ图像编码器，经过DP（Diffusion Process扩散加噪过程），好多个时间步后形成Zt，再以c（更高视觉皮层的text information）为条件的U-Net迭代去噪，得到Zc（结合了语义条件去噪后的潜在表示。），再经过D解码得到Xzc。**如下图所示**
+fMRI经过训练的线性模型得到预测的z向量，这是fMRI的潜在表征图像，再经过一个D（图像解码器）得到粗糙的Xz粗糙的重建图像。Xz经过调整尺寸再送入ϵ图像编码器，经过DP（Diffusion Process扩散加噪过程），形成Zt，再以c（更高视觉皮层的text information）为条件的U-Net迭代好几步去噪，得到Zc（结合了语义条件去噪后的潜在表示。），再经过D解码得到Xzc。**如下图所示**
 
 <img width="348" height="550" alt="10205187-fig-2-source-small" src="https://github.com/user-attachments/assets/1658d0d1-c78a-4fe5-9c1d-e651bf210cbf" />
 
-U-Net用反卷积组合特征的排列方式以分类图像
+U-Net用反卷积组合特征的排列方式以分类图像。
+
+LDM先训练自编码器，在隐藏控件中迭代去噪，省算力
 
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
