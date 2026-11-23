@@ -142,7 +142,9 @@ fMRI经过训练的线性模型得到预测的z向量，这是fMRI的潜在表�
 
 U-Net用反卷积组合特征的排列方式以分类图像。
 
-LDM先训练自编码器，在隐藏控件中迭代去噪，省算力
+LDM先训练自编码器，在隐藏控件中迭代去噪，省算力。
+
+我们方法中唯一需要训练的是构建线性模型，将 fMRI 信号映射到每个 LDM 组件，无需对深度学习模型进行训练或微调。这就很坏了。
 
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
