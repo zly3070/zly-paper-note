@@ -154,6 +154,11 @@ LDM先训练自编码器，在隐藏控件中迭代去噪，省算力。
 
 做了一组测试，检测由z，c和Zc重建得到的图像。这是同一个受试者的视觉重建结果
 
+对重建图像具体细节的分歧可能源于受试者间感知体验的不同，而非重建失败。受试者在每个图片上的重建也体现出一定的相关性和趋同性。
+
+<img width="550" height="462" alt="10205187-fig-4-source-small" src="https://github.com/user-attachments/assets/12328695-72f2-4cda-93a5-f2ee9608a110" />
+
+
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
 Reading information graphics: The role of spatial contiguity and dual attentional guidance，2009：
