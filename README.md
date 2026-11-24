@@ -150,6 +150,10 @@ LDM先训练自编码器，在隐藏控件中迭代去噪，省算力。
 
 如果将场景世界视为一种可拟合的多维形态，那么可以尝试让模型去拟合这个世界。而非是本质上的分类器。
 
+<img width="526" height="550" alt="10205187-fig-3-source-small" src="https://github.com/user-attachments/assets/75a2c8b1-dc15-468f-8bfe-e788a117b1cf" />
+
+做了一组测试，检测由z，c和Zc重建得到的图像。这是同一个受试者的视觉重建结果
+
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
 Reading information graphics: The role of spatial contiguity and dual attentional guidance，2009：
