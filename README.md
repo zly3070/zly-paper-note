@@ -159,6 +159,9 @@ LDM先训练自编码器，在隐藏控件中迭代去噪，省算力。
 <img width="550" height="462" alt="10205187-fig-4-source-small" src="https://github.com/user-attachments/assets/12328695-72f2-4cda-93a5-f2ee9608a110" />
 
 
+
+_相关和重现点击[这里](./vision-reconsturction-from-brain-activity)_
+
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
 Reading information graphics: The role of spatial contiguity and dual attentional guidance，2009：
