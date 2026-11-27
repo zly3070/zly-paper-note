@@ -5,3 +5,7 @@ https://www.cell.com/AJHG/fulltext/S0896-6273(08)00958-6
 combining local image bases of multiple scales, whose contrasts were independently decoded from fMRI activity by automatically selecting relevant voxels and exploiting their correlated patterns. 
 
 视网膜拓扑图（Retinotopic map）是指在视觉系统中，视觉刺激在视网膜上的空间分布通过神经元网络在中枢神经系统中保持的拓扑映射。
+
+拓扑即保持顺序性的意思。
+
+一种可能的方法是利用早期视觉皮层中的视网膜定位。视网膜拓扑将特定视野位置与活动皮层位置或体素关联起来，从而从视野映射到皮层体素。
