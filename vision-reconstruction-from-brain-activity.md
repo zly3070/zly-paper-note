@@ -11,3 +11,5 @@ combining local image bases of multiple scales, whose contrasts were independent
 一种可能的方法是利用早期视觉皮层中的视网膜定位。视网膜拓扑将特定视野位置与活动皮层位置或体素关联起来，从而从视野映射到皮层体素。
 
 也有可能是多体素模式，视觉图像被认为在视觉皮层的多个空间尺度上表现。
+
+It may be possible to extract multiscale information from fMRI signals and use it to achieve better reconstruction.
