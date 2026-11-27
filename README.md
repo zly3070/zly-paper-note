@@ -160,7 +160,7 @@ LDM先训练自编码器，在隐藏控件中迭代去噪，省算力。
 
 
 
-_相关和重现点击[这里](./vision-reconsturction-from-brain-activity)_
+_[Click here](./vision-reconsturction-from-brain-activity.md) to view the reconstruction work and more details._
 
 EYELIGNR:AligningGazeandTextviaContrastiveLearningforImprovedReadingScanpathPrediction，2026
 
