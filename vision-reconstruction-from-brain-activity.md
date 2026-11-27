@@ -13,3 +13,9 @@ combining local image bases of multiple scales, whose contrasts were independent
 也有可能是多体素模式，视觉图像被认为在视觉皮层的多个空间尺度上表现。
 
 It may be possible to extract multiscale information from fMRI signals and use it to achieve better reconstruction.
+
+<img width="692" height="694" alt="gr1" src="https://github.com/user-attachments/assets/8417be68-f981-4aa4-86e3-cb6fa36c0b6f" />
+
+̂𝐼(𝑥|𝐫) = ∑_m * 𝜆𝑚⁢ * 𝐶𝑚⁡(𝐫) * ⁢𝜙𝑚⁡(𝑥)
+
+
