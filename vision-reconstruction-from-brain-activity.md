@@ -20,4 +20,4 @@ It may be possible to extract multiscale information from fMRI signals and use i
 
 多体素解码器体现出了更高的性能，也说明了在早期视觉皮层，视野位置与皮层位置确实有相当规则的对应。
 
-
+我发现在视野中央有视觉显著性的图像重建效果明显更好，这或许和眼动有关，值得考察一下。
