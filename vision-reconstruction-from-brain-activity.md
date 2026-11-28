@@ -18,4 +18,6 @@ It may be possible to extract multiscale information from fMRI signals and use i
 
 ̂𝐼(𝑥|𝐫) = ∑_m * 𝜆𝑚⁢ * 𝐶𝑚⁡(𝐫) * ⁢𝜙𝑚⁡(𝑥)
 
+多体素解码器体现出了更高的性能，也说明了在早期视觉皮层，视野位置与皮层位置确实有相当规则的对应。
+
 
