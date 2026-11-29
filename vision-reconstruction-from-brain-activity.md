@@ -1,6 +1,6 @@
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
-https://www.cell.com/AJHG/fulltext/S0896-6273(08)00958-6
 
+https://www.cell.com/AJHG/fulltext/S0896-6273(08)00958-6
 
 combining local image bases of multiple scales, whose contrasts were independently decoded from fMRI activity by automatically selecting relevant voxels and exploiting their correlated patterns. 
 
@@ -20,13 +20,13 @@ It may be possible to extract multiscale information from fMRI signals and use i
 
 多体素解码器体现出了更高的性能，也说明了在早期视觉皮层，视野位置与皮层位置确实有相当规则的对应。
 
+<img width="2641" height="2245" alt="gr4_lrg" src="https://github.com/user-attachments/assets/965f3cdc-79d1-4b1d-8001-d5036e2fea7e" />
+
 我发现在视野中央有视觉显著性的图像重建效果明显更好，这或许和眼动有关，值得考察一下。
 
 ## Visual Image Reconstruction from Brain Activity via Latent Representation, Annual Review of Vision Science 11 2025
 
-The image identification was still constrained by the candidate image set. Even more challenging is visual image reconstruction, which decodes visual perception into an image, free from the constraint of categories.
+Visual image reconstruction, the decoding of perceptual content from brain activity into images, has advanced significantly with the integration of deep neural networks (DNNs) and generative models. This review traces the field's evolution from early classification approaches to sophisticated reconstructions that capture detailed, subjective visual experiences, emphasizing the roles of hierarchical latent representations, compositional strategies, and modular architectures. Despite notable progress, challenges remain, such as achieving true zero-shot generalization for unseen images and accurately modeling the complex, subjective aspects of perception. We discuss the need for diverse datasets, refined evaluation metrics aligned with human perceptual judgments, and compositional representations that strengthen model robustness and generalizability. Ethical issues, including privacy, consent, and potential misuse, are underscored as critical considerations for responsible development. Visual image reconstruction offers promising insights into neural coding and enables new psychological measurements of visual experiences, with applications spanning clinical diagnostics and brain–machine interfaces.
 
-A possible approach is to utilize the retinotopy in the early visual cortex. The retinotopy associates the specific visual field location to the active cortical location, or voxel, providing a mapping from the visual field to the cortical voxels (Engel et al., 1994; Sereno et al., 1995). Thus, one may predict local contrast information by monitoring the fMRI signals corresponding to the retinotopy map of the target visual field location. The retinotopy can be further elaborated using a voxel receptive-field model. By inverting the receptive-field model, a presented image can be inferred given the brain activity consistent with the retinotopy (Thirion et al., 2006).
-
-**It may not be optimal.** We should take the activity patterns into consideration, for instance the muiltuvoxel patterns are not taken into account for the prediction of the visiual stimulus.
+After talking about the simple Linear combinations, then comes the hierarchical latent representations of visual images derived form deep neural networks(DNNs), these approaches now offer a pathway to reconstruct more complex and subjective visual experiences.
 
