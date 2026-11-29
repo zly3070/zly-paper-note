@@ -28,3 +28,5 @@ The image identification was still constrained by the candidate image set. Even 
 
 A possible approach is to utilize the retinotopy in the early visual cortex. The retinotopy associates the specific visual field location to the active cortical location, or voxel, providing a mapping from the visual field to the cortical voxels (Engel et al., 1994; Sereno et al., 1995). Thus, one may predict local contrast information by monitoring the fMRI signals corresponding to the retinotopy map of the target visual field location. The retinotopy can be further elaborated using a voxel receptive-field model. By inverting the receptive-field model, a presented image can be inferred given the brain activity consistent with the retinotopy (Thirion et al., 2006).
 
+**It may not be optimal.** We should take the activity patterns into consideration, for instance the muiltuvoxel patterns are not taken into account for the prediction of the visiual stimulus.
+
