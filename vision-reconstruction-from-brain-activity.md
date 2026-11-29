@@ -24,3 +24,5 @@ It may be possible to extract multiscale information from fMRI signals and use i
 
 ## Visual Image Reconstruction from Brain Activity via Latent Representation, Annual Review of Vision Science 11 2025
 
+The image identification was still constrained by the candidate image set. Even more challenging is visual image reconstruction, which decodes visual perception into an image, free from the constraint of categories
+
