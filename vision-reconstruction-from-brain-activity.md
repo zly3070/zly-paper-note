@@ -38,6 +38,8 @@ Another critical development in neural decoding was the introduction of populati
 
 Reconsturcitoin means generalization capabilities.
 
-### NeuroAI
+### NeuroAI, a field focused on bridging artificial and biological neural networks 
 
 The muiltilayered designs of hierarchical framework mirrored the brain's hierarchical processing stages. 
+
+Visual recognition and generative models form a two-step pipeline that underpins our visual image reconstruction methods, as described in the following section ( Figure 1 ). This pipeline begins with a translator that maps brain activity to latent representations within a pretrained DNN-based recognition model. Next, a generator synthesizes visual images from these predicted (i.e., decoded) latent representations using a generative model. This approach enables a seamless transformation from neural signals to high-fidelity visual outputs, effectively bridging the gap between neural and computational representations.
