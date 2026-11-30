@@ -34,4 +34,6 @@ BMIs(Brain-machine interface) and BCIs(brain-computer interface).
 
 Another critical development in neural decoding was the introduction of population vectors, initially developed to predict movement direction from motor cortex activity (Georgopoulos et al. 1986, Salinas & Abbott 1994). This method proposed that the collective activity of a neural population could be linearly combined to generate a vector pointing to the intended movement direction.
 
-这个很有意思，没想到90年代的科学家就已经想到如此了
+这个很有意思，没想到90年代的科学家就已经想到如此了。
+
+Reconsturcitoin means generalization capabilities.
