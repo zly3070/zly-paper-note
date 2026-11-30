@@ -37,3 +37,5 @@ Another critical development in neural decoding was the introduction of populati
 这个很有意思，没想到90年代的科学家就已经想到如此了。
 
 Reconsturcitoin means generalization capabilities.
+
+NeuroAI
