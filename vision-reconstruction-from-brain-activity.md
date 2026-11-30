@@ -38,4 +38,6 @@ Another critical development in neural decoding was the introduction of populati
 
 Reconsturcitoin means generalization capabilities.
 
-NeuroAI
+### NeuroAI
+
+The muiltilayered designs of hierarchical framework mirrored the brain's hierarchical processing stages. 
