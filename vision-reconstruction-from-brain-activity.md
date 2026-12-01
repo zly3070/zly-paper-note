@@ -20,7 +20,7 @@ It may be possible to extract multiscale information from fMRI signals and use i
 
 多体素解码器体现出了更高的性能，也说明了在早期视觉皮层，视野位置与皮层位置确实有相当规则的对应。
 
-<img width="2641" height="2245" alt="gr4_lrg" src="https://github.com/user-attachments/assets/965f3cdc-79d1-4b1d-8001-d5036e2fea7e" />
+<img width="2641" height="2245" alt="image" src="https://github.com/user-attachments/assets/861235e7-4885-4cf0-85af-67e5301fb805" />
 
 我发现在视野中央有视觉显著性的图像重建效果明显更好，这或许和眼动有关，值得考察一下。
 
@@ -45,5 +45,7 @@ The muiltilayered designs of hierarchical framework mirrored the brain's hierarc
 Visual recognition and generative models form a two-step pipeline that underpins our visual image reconstruction methods, as described in the following section ( Figure 1 ). This pipeline begins with a translator that maps brain activity to latent representations within a pretrained DNN-based recognition model. Next, a generator synthesizes visual images from these predicted (i.e., decoded) latent representations using a generative model. This approach enables a seamless transformation from neural signals to high-fidelity visual outputs, effectively bridging the gap between neural and computational representations.
 
 The early work by Miyawaki et al. (2008) used contrast-based local image bases to decode visual images from brain activity. These bases captured basic visual local contrast features, reflecting the representations at lower layers of DNNs. They were limited in scope, representing only fundamental aspects of visual perception. In contrast, a DNN provides a hierarchical structure that parallels the human visual system, capturing different levels of detail, from simple features to complex objects. While intermediate feature representations are often nameless and faceless, making them challenging to interpret with simple parametric models or semantics, this alignment allows for a more accurate translation of brain activity into DNN activations, enhancing our understanding of visual processing.
+
+A core concept in NeuroAI is the alignment between the hierarchical representations in DNNs and human visual processing
 
 
