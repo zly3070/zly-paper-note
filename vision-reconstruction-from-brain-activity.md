@@ -64,7 +64,11 @@ Observations: Failed replication and convincing reconstruction from random data
 
 使用 fMRI 信号映射到 VAE 变分自编码器的潜空间，使得重建工作从语义性的模糊先验，而不是完全随机的噪音，从而减少了随机性；提升了重建的忠实度。
 
+fMRI 信号和图像本身所携带的信息在“组织方式”上并不对等，这种不对称部分源于：人类感知物体时并不是逐像素、均匀地处理整张图，而是以“区域化”的方式进行——先由整体性的先验知识引导，重点关注某些区域；而图像在计算模型中通常是以“图像块（patch）”或“整图（global）”的粒度被处理的。
+
 <img width="997" height="381" alt="图片" src="https://github.com/user-attachments/assets/a9ffb76c-50fa-4cf6-a1a7-207ccb85556d" />
+
+CIM模块的详细信息：通过采用全景分割掩码和无监督聚类，我们聚合分层区域语义以模拟认知整合，从而提高区域内语义一致性。
 
 ## BrainCognizer: Brain Decoding with Human Visual Cognition Simulation for fMRI-to-Image Reconstruction（IEEE, 2026）
 
