@@ -70,6 +70,10 @@ fMRI 信号和图像本身所携带的信息在“组织方式”上并不对等
 
 CIM模块的详细信息：通过采用全景分割掩码和无监督聚类，我们聚合分层区域语义以模拟认知整合，从而提高区域内语义一致性。
 
+看完了，感觉还行，但是 CCM 我有些不知道它在干嘛，姑且算是一种对齐的方式好了。然后范式是值得学习的，VAE提供的轮廓等信息，再加上解析出来的高级信息作为条件送入 diffusion model。
+
+之后的重建要着重关注上层信息的解析/。
+
 ## BrainCognizer: Brain Decoding with Human Visual Cognition Simulation for fMRI-to-Image Reconstruction（IEEE, 2026）
 
 这篇文章主要值得学习的点在于少样本的高效训练，后期可以看一下。
