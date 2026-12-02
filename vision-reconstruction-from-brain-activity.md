@@ -50,3 +50,12 @@ A core concept in NeuroAI is the alignment between the hierarchical representati
 
 总体上就这样了，我看不出什么东西，毕竟是综述，但是至少知道了近年的方向和架构是采取的什么样的设计。
 
+## Spurious reconstruction from brain activity
+
+Observations: Failed replication and convincing reconstruction from random data
+
+<img width="1661" height="800" alt="x16" src="https://github.com/user-attachments/assets/01079a8e-1264-4c8e-b434-05b2fb85a161" />
+
+**图2：UMAP可视化比较NSD（左）和Deeprecon（右）数据集的CLIP文本特征。橙色点代表测试样本，灰色点代表训练样本。NSD显示训练和测试分布之间存在显著重叠，而Deeprecon保持清晰分离。**
+
+
