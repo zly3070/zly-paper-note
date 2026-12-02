@@ -63,3 +63,6 @@ Observations: Failed replication and convincing reconstruction from random data
 ## the VAE [37] in the diffusion captures low-level visual codebooks. By mapping fMRI signals into the VAE latent space, the reconstruction process starts from a semantically blur prior instead of random noise, thus mitigating the stochasticity introduced by diffusion and improving reconstruction fidelity. Following form the peper of "BrainCognizer: Brain Decoding with Human Visual Cognition Simulation for fMRI-to-Image Reconstruction "
 
 使用 fMRI 信号映射到 VAE 变分自编码器的潜空间，使得重建工作从语义性的模糊先验，而不是完全随机的噪音，从而减少了随机性；提升了重建的忠实度。
+
+<img width="997" height="381" alt="图片" src="https://github.com/user-attachments/assets/a9ffb76c-50fa-4cf6-a1a7-207ccb85556d" />
+
