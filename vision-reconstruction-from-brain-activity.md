@@ -66,3 +66,6 @@ Observations: Failed replication and convincing reconstruction from random data
 
 <img width="997" height="381" alt="图片" src="https://github.com/user-attachments/assets/a9ffb76c-50fa-4cf6-a1a7-207ccb85556d" />
 
+## BrainCognizer: Brain Decoding with Human Visual Cognition Simulation for fMRI-to-Image Reconstruction（IEEE, 2026）
+
+这篇文章主要值得学习的点在于少样本的高效训练，后期可以看一下。
