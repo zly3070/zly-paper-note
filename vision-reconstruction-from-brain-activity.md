@@ -48,4 +48,3 @@ The early work by Miyawaki et al. (2008) used contrast-based local image bases t
 
 A core concept in NeuroAI is the alignment between the hierarchical representations in DNNs and human visual processing
 
-
