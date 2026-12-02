@@ -52,10 +52,14 @@ A core concept in NeuroAI is the alignment between the hierarchical representati
 
 ## Spurious reconstruction from brain activity
 
+https://www.alphaxiv.org/zh/abs/2405.10078
+
 Observations: Failed replication and convincing reconstruction from random data
 
 <img width="1661" height="800" alt="x16" src="https://github.com/user-attachments/assets/01079a8e-1264-4c8e-b434-05b2fb85a161" />
 
 **图2：UMAP可视化比较NSD（左）和Deeprecon（右）数据集的CLIP文本特征。橙色点代表测试样本，灰色点代表训练样本。NSD显示训练和测试分布之间存在显著重叠，而Deeprecon保持清晰分离。**
 
-https://www.alphaxiv.org/zh/abs/2405.10078
+## the VAE [37] in the diffusion captures low-level visual codebooks. By mapping fMRI signals into the VAE latent space, the reconstruction process starts from a semantically blur prior instead of random noise, thus mitigating the stochasticity introduced by diffusion and improving reconstruction fidelity. Following form the peper of "BrainCognizer: Brain Decoding with Human Visual Cognition Simulation for fMRI-to-Image Reconstruction "
+
+使用 fMRI 信号映射到 VAE 变分自编码器的潜空间，使得重建工作从语义性的模糊先验，而不是完全随机的噪音，从而减少了随机性；提升了重建的忠实度。
