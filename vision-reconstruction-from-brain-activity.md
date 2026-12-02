@@ -58,4 +58,4 @@ Observations: Failed replication and convincing reconstruction from random data
 
 **图2：UMAP可视化比较NSD（左）和Deeprecon（右）数据集的CLIP文本特征。橙色点代表测试样本，灰色点代表训练样本。NSD显示训练和测试分布之间存在显著重叠，而Deeprecon保持清晰分离。**
 
-
+https://www.alphaxiv.org/zh/abs/2405.10078
