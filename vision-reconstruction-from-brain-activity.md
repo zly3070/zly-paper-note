@@ -31,6 +31,7 @@
 
 如果扩散结果会稳定地跟随低级图移动，就有理由投入时间改进 fMRI 的空间解码；如果在当前设置下几乎不跟随，有限研究的就应该是扩散模型如何使用这个条件，或者转而研究对于 fMRI 的高级解码。
 
+**在高层语义条件和扩散参数固定时，从 fMRI 解码出的初始图，其像素相关、主体位置和轮廓准确度的改善，分别能在多大程度上传递到最终重建图？**
 
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
 
