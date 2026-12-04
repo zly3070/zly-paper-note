@@ -1,4 +1,31 @@
-## TODO：使用 MindEye 公开的 subj01 权重，复现了 BrainCognizer 沿用的低层重建流程
+## TODO：使用 MindEye 公开的 subj01 权重，复现 BrainCognizer 沿用的低层重建流程
+
+<img width="775" height="403" alt="651cf446-ee01-4c01-8c27-146beedd4a3f" src="https://github.com/user-attachments/assets/32cd4b56-8fa7-448c-9e30-c9b8441f5d09" />
+<img width="775" height="403" alt="87c48aa0-4b91-4d53-be98-aad998d2a6c3" src="https://github.com/user-attachments/assets/b4396d3b-fffc-4862-bb61-d4c0960d5266" />
+<img width="775" height="403" alt="79594fa0-753f-46b7-ae5e-ff9c02f29f7c" src="https://github.com/user-attachments/assets/6e1f17d6-21f9-421f-b64c-d286c709e438" />
+<img width="775" height="403" alt="1b542e40-4873-4ce8-ba18-36ee7b943831" src="https://github.com/user-attachments/assets/4fd3cc52-9936-48f4-a113-0bdec217a6e7" />
+<img width="775" height="403" alt="2b8dbf99-f476-4e95-b8c4-26ce990ab11d" src="https://github.com/user-attachments/assets/00d89234-2a9b-4cc4-a660-b95bfbc00ed5" />
+<img width="775" height="403" alt="797fd59e-ccaf-4c6f-8d92-e93c62fb52b8" src="https://github.com/user-attachments/assets/5eb9a541-e9d9-4193-b09c-c38c6491dc5c" />
+<img width="775" height="403" alt="9e00e010-d0ed-4f44-bc5f-dd319d74b53b" src="https://github.com/user-attachments/assets/90e0fe15-c529-42de-83b6-c766dc899129" />
+<img width="775" height="403" alt="f6c0d36a-e0b6-4f05-a5ac-98d0f0498d64" src="https://github.com/user-attachments/assets/61d4f822-afc7-4be8-b74b-31112c86a4f8" />
+<img width="775" height="403" alt="f672daca-b503-46e6-9f9d-0217c815ee08" src="https://github.com/user-attachments/assets/f5391502-03e1-4de4-9d21-001ef2dad5d0" />
+<img width="775" height="403" alt="2406f3a0-d30d-476f-b144-12a009e1d88c" src="https://github.com/user-attachments/assets/9b8ccdb7-4251-40b1-8d1b-367d34e4fb38" />
+<img width="775" height="403" alt="30d61b44-f6a3-4441-84f9-b8463ab4aff7" src="https://github.com/user-attachments/assets/67402e71-dae3-4512-8676-a81b21fb57a8" />
+<img width="775" height="403" alt="2024481e-e67f-4d7a-b474-4b19449845a4" src="https://github.com/user-attachments/assets/21793a35-5284-40a0-9c17-fcecd4d9d120" />
+<img width="775" height="403" alt="4f821ab5-456d-4be5-928d-525b03de709c" src="https://github.com/user-attachments/assets/ef8c5a57-26ad-42c3-95d1-328c58c30bbc" />
+<img width="775" height="403" alt="735f7369-6c13-4629-8300-00da1c17ac31" src="https://github.com/user-attachments/assets/a67ad656-683e-491a-961d-0160b45b4013" />
+<img width="775" height="403" alt="c37501a8-2e08-4e89-98e7-c9e73184efd1" src="https://github.com/user-attachments/assets/243f97e8-f0cf-4e4c-af3e-a90d6744847a" />
+<img width="775" height="403" alt="ff011514-9c0a-4cb3-9f9b-31ea43841c59" src="https://github.com/user-attachments/assets/c52bb143-4c47-46c0-a05e-e3a710a88fbd" />
+<img width="775" height="403" alt="e64468f4-2391-48ba-b837-6adb9efbc85b" src="https://github.com/user-attachments/assets/a64c7724-0703-4eee-bf50-6a7d286417cd" />
+<img width="775" height="403" alt="98bb1544-e88e-4299-b3b6-0f7fad2939fd" src="https://github.com/user-attachments/assets/7a93731a-3993-42a0-8ba0-44c6ec7f271b" />
+<img width="775" height="403" alt="3f8bfbd9-0154-4b53-a3e7-f5f423132aec" src="https://github.com/user-attachments/assets/94f137c4-b24b-4567-8371-303c0445b145" />
+<img width="775" height="403" alt="8981495c-0e4c-4d80-98e1-c86344cc26ae" src="https://github.com/user-attachments/assets/dc726351-3ad9-4516-ac0f-502bdc25e6b0" />
+<img width="775" height="403" alt="b37a9c76-6947-424c-95ee-825c549df7a8" src="https://github.com/user-attachments/assets/7fc75b5c-bc7f-4c58-8614-16d272a27e85" />
+
+
+效果好差...
+
+讨论低级重建效果对于高级重建效果的影响的显著性：
 
 
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
