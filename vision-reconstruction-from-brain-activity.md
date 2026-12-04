@@ -26,6 +26,10 @@
 效果好差...
 
 讨论低级重建效果对于高级重建效果的影响的显著性：
+- 1. 位置：低级图移动，高级图怎么变
+  2. 低级图的优化，高级图是否有改善
+
+如果扩散结果会稳定地跟随低级图移动，就有理由投入时间改进 fMRI 的空间解码；如果在当前设置下几乎不跟随，有限研究的就应该是扩散模型如何使用这个条件，或者转而研究对于 fMRI 的高级解码。
 
 
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
