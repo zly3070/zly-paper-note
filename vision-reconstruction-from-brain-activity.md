@@ -1,3 +1,6 @@
+## TODO：使用 MindEye 公开的 subj01 权重，复现了 BrainCognizer 沿用的低层重建流程
+
+
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
 
 https://www.cell.com/AJHG/fulltext/S0896-6273(08)00958-6
