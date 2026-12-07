@@ -1,4 +1,4 @@
-## TODO：使用 MindEye 公开的 subj01 权重，复现 BrainCognizer 沿用的低层重建流程
+<img width="768" height="280" alt="e4cd5f80-cc5e-4547-9a53-416afdb8287f" src="https://github.com/user-attachments/assets/4545da9b-0e55-419c-9a79-fb4a74d34451" />## TODO：使用 MindEye 公开的 subj01 权重，复现 BrainCognizer 沿用的低层重建流程
 
 <img width="775" height="403" alt="651cf446-ee01-4c01-8c27-146beedd4a3f" src="https://github.com/user-attachments/assets/32cd4b56-8fa7-448c-9e30-c9b8441f5d09" />
 <img width="775" height="403" alt="87c48aa0-4b91-4d53-be98-aad998d2a6c3" src="https://github.com/user-attachments/assets/b4396d3b-fffc-4862-bb61-d4c0960d5266" />
@@ -33,13 +33,14 @@
 
 **在高层语义条件和扩散参数固定时，从 fMRI 解码出的初始图，其像素相关、主体位置和轮廓准确度的改善，分别能在多大程度上传递到最终重建图？**
 
-重建对比：
+重建对比：效果是 disgusting
 
 <img width="768" height="280" alt="ca73d3ef-a579-4efa-bfc2-adf1183b6c0d" src="https://github.com/user-attachments/assets/b0ace495-fb99-4e57-a966-a01d9d7926a8" />
 <img width="768" height="280" alt="e35c45b7-4561-431e-bbdc-a6c9489e6e85" src="https://github.com/user-attachments/assets/b977b763-a1e0-4546-91e2-677b83865984" />
+下图是对低级图做了17×17 均值模糊处理之后，重建效果竟然惊人的相似，这说明了语义信息可能控制了绝大多数
+<img width="768" height="280" alt="e4cd5f80-cc5e-4547-9a53-416afdb8287f" src="https://github.com/user-attachments/assets/3e1e8e1c-32bd-42e8-9589-6837b991d789" />
 
 
-效果是 disgusting
 
 
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
