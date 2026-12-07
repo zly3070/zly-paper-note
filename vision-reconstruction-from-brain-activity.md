@@ -33,6 +33,15 @@
 
 **在高层语义条件和扩散参数固定时，从 fMRI 解码出的初始图，其像素相关、主体位置和轮廓准确度的改善，分别能在多大程度上传递到最终重建图？**
 
+重建对比：
+
+<img width="768" height="280" alt="ca73d3ef-a579-4efa-bfc2-adf1183b6c0d" src="https://github.com/user-attachments/assets/b0ace495-fb99-4e57-a966-a01d9d7926a8" />
+<img width="768" height="280" alt="e35c45b7-4561-431e-bbdc-a6c9489e6e85" src="https://github.com/user-attachments/assets/b977b763-a1e0-4546-91e2-677b83865984" />
+
+
+效果是 disgusting
+
+
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
 
 https://www.cell.com/AJHG/fulltext/S0896-6273(08)00958-6
