@@ -55,6 +55,8 @@
 
 已有这样的测试，SSIM 结构相似度得到很微小的变化， PixCorr得到小幅的上升，这答案无疑是悲观的。直观上来看，这意味着从随机的噪声中进行高级重建的效果几乎和从低级像素图中得来的一样，说明了低级像素图的贡献很低很低。
 
+<img width="598" height="242" alt="image" src="https://github.com/user-attachments/assets/4d341fa3-a2ae-4a53-836c-25b18369c987" />
+
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
 
 https://www.cell.com/AJHG/fulltext/S0896-6273(08)00958-6
