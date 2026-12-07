@@ -36,12 +36,22 @@
 重建对比：效果是 disgusting
 
 <img width="768" height="280" alt="ca73d3ef-a579-4efa-bfc2-adf1183b6c0d" src="https://github.com/user-attachments/assets/b0ace495-fb99-4e57-a966-a01d9d7926a8" />
-<img width="768" height="280" alt="e35c45b7-4561-431e-bbdc-a6c9489e6e85" src="https://github.com/user-attachments/assets/b977b763-a1e0-4546-91e2-677b83865984" />
-下图是对低级图做了17×17 均值模糊处理之后，重建效果竟然惊人的相似，这说明了语义信息可能控制了绝大多数
 <img width="768" height="280" alt="e4cd5f80-cc5e-4547-9a53-416afdb8287f" src="https://github.com/user-attachments/assets/3e1e8e1c-32bd-42e8-9589-6837b991d789" />
 
+对低级图做了17×17均值模糊处理之后，重建效果竟然惊人的相似，这说明了语义信息可能控制了绝大多数，下面是更多的对比：
 
+<img width="768" height="280" alt="822e2487-a96f-4d49-9805-4d92b650b96d" src="https://github.com/user-attachments/assets/cb3670ac-29f0-48d2-b19b-1901c0280679" />
+<img width="768" height="280" alt="90ebbe01-bfd4-46c4-9ce8-f32106cde6fd" src="https://github.com/user-attachments/assets/13ea06d9-47ee-4ef5-85b3-0a2279f75bee" />
 
+<img width="768" height="280" alt="7c4c2fd5-0ced-4688-8929-3b563e2caf19" src="https://github.com/user-attachments/assets/525106c6-1db7-4b03-98b6-07daafb194c5" />
+<img width="768" height="280" alt="80ecf61f-0e2b-4001-be8e-b16c0c20bc3d" src="https://github.com/user-attachments/assets/f2fa65ce-7546-4e2f-8d76-96fec775eef7" />
+
+<img width="768" height="280" alt="a1acebf4-849c-4df4-815e-472e776fe481" src="https://github.com/user-attachments/assets/97d8b04c-e288-423f-bb5d-2cb2c9c33683" />
+<img width="768" height="280" alt="df7e3793-0b82-4714-9e5e-8d9b2c7fd162" src="https://github.com/user-attachments/assets/ba1dc0c1-b582-46f9-b768-b39b87a1169f" />
+
+但是或许也可以说明高级重建在语义上保持的是很好的。
+
+## TODO：这样的比较不够彻底，接下来我要把语义单独的送入扩散中，做 zero-shot 。
 
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
 
