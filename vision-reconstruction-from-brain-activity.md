@@ -1,4 +1,4 @@
-<img width="768" height="280" alt="e4cd5f80-cc5e-4547-9a53-416afdb8287f" src="https://github.com/user-attachments/assets/4545da9b-0e55-419c-9a79-fb4a74d34451" />## TODO：使用 MindEye 公开的 subj01 权重，复现 BrainCognizer 沿用的低层重建流程
+## TODO：使用 MindEye 公开的 subj01 权重，复现 BrainCognizer 沿用的低层重建流程
 
 <img width="775" height="403" alt="651cf446-ee01-4c01-8c27-146beedd4a3f" src="https://github.com/user-attachments/assets/32cd4b56-8fa7-448c-9e30-c9b8441f5d09" />
 <img width="775" height="403" alt="87c48aa0-4b91-4d53-be98-aad998d2a6c3" src="https://github.com/user-attachments/assets/b4396d3b-fffc-4862-bb61-d4c0960d5266" />
