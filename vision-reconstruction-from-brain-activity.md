@@ -62,6 +62,8 @@ mindeye
 
 <img width="598" height="242" alt="image" src="https://github.com/user-attachments/assets/4d341fa3-a2ae-4a53-836c-25b18369c987" />
 
+这篇有点久了，我再读读更新的文章
+
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
 
 https://www.cell.com/AJHG/fulltext/S0896-6273(08)00958-6
