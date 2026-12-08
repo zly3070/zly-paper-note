@@ -1,3 +1,8 @@
+arxiv.org/html/2305.18274v2 
+
+mindeye
+
+
 ## TODO：使用 MindEye 公开的 subj01 权重，复现 BrainCognizer 沿用的低层重建流程
 
 <img width="775" height="403" alt="651cf446-ee01-4c01-8c27-146beedd4a3f" src="https://github.com/user-attachments/assets/32cd4b56-8fa7-448c-9e30-c9b8441f5d09" />
