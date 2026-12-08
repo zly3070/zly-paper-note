@@ -64,6 +64,12 @@ mindeye
 
 这篇有点久了，我再读读更新的文章
 
+<img width="820" height="168" alt="image" src="https://github.com/user-attachments/assets/743711e8-5a40-4a49-9e11-5822cecdc292" />
+
+<img width="820" height="275" alt="image" src="https://github.com/user-attachments/assets/8281da33-76dd-4ebb-8a34-26cc66824e2c" />
+
+效果竟然能都挺不错的，深度头和颜色头很好的起到了作用
+
 ## Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders, Neuron 2008
 
 https://www.cell.com/AJHG/fulltext/S0896-6273(08)00958-6
