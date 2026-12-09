@@ -1,7 +1,4 @@
-arxiv.org/html/2305.18274v2 
-
-mindeye
-
+ [mindeye-arxiv.org/html/2305.18274v2](https://arxiv.org/html/2305.18274v2)
 
 ## TODO：使用 MindEye 公开的 subj01 权重，复现 BrainCognizer 沿用的低层重建流程
 
