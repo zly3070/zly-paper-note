@@ -1,8 +1,8 @@
 ## Brain Perception Decoder of Meta
 
- VAE 大概是不好的，最近的都已经放弃了这一点
+VAE 大概是不好的，最近的都已经放弃了这一点。
 
-  Brain Interaction Transformer (BIT)
+  Brain Interaction Transformer (BIT), allowing effective interactions between clusters of functionally-similar brain-voxels.
  
  [mindeye-arxiv.org/html/2305.18274v2](https://arxiv.org/html/2305.18274v2)
 
