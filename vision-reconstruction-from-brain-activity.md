@@ -2,7 +2,9 @@
 
 VAE 大概是不好的，最近的都已经放弃了这一点。
 
-  Brain Interaction Transformer (BIT), allowing effective interactions between clusters of functionally-similar brain-voxels.
+Brain Interaction Transformer (BIT), allowing effective interactions between clusters of functionally-similar brain-voxels.
+
+这玩意越看越不简单啊，与其他相比时，竟然能有这么好的直观上的忠实程度
  
  [mindeye-arxiv.org/html/2305.18274v2](https://arxiv.org/html/2305.18274v2)
 
