@@ -1,6 +1,8 @@
 ## Brain Perception Decoder of Meta
 
  VAE 大概是不好的，最近的都已经放弃了这一点
+
+  Brain Interaction Transformer (BIT)
  
  [mindeye-arxiv.org/html/2305.18274v2](https://arxiv.org/html/2305.18274v2)
 
