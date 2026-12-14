@@ -5,6 +5,8 @@ VAE 大概是不好的，最近的都已经放弃了这一点。
 Brain Interaction Transformer (BIT), allowing effective interactions between clusters of functionally-similar brain-voxels.
 
 这玩意越看越不简单啊，与其他相比时，竟然能有这么好的直观上的忠实程度
+
+BIT’s design is inspired by principles of brain organization. Neural processing is distributed across many regions rather than centralized. In the visual cortex, spatial information is organized retinotopically, preserving the layout of the visual field. Different aspects of visual representation such as color, shape, and higher-level semantic features are localized to distinct yet interconnected regions (Kandel et al., 2013).
  
  [mindeye-arxiv.org/html/2305.18274v2](https://arxiv.org/html/2305.18274v2)
 
