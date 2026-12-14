@@ -7,10 +7,14 @@ Brain Interaction Transformer (BIT), allowing effective interactions between clu
 这玩意越看越不简单啊，与其他相比时，竟然能有这么好的直观上的忠实程度
 
 BIT’s design is inspired by principles of brain organization. Neural processing is distributed across many regions rather than centralized. In the visual cortex, spatial information is organized retinotopically, preserving the layout of the visual field. Different aspects of visual representation such as color, shape, and higher-level semantic features are localized to distinct yet interconnected regions (Kandel et al., 2013).
- 
- [mindeye-arxiv.org/html/2305.18274v2](https://arxiv.org/html/2305.18274v2)
+
+读完后发现BIT的思想是极好的，按功能聚类分簇，部分Brain Token呈现出明显的对侧视野组织规律，还有一些Token表现出对人脸、肢体、文字等内容的选择性，再次印证了一定的视网膜拓扑映射。VGG和CLIP实际上由同一个BIT出发，架构完全相同，监督对象的不同决定了其分别输出低级toke和语义token，可是低级分支和语义分支又在多大程度上了获取相同的信息呢？
+
+今天师兄还提到了**img2fMRI**的方向，可待研究。但是明天的组会怎么办？
 
 ## TODO：使用 MindEye 公开的 subj01 权重，复现 BrainCognizer 沿用的低层重建流程
+
+ [mindeye-arxiv.org/html/2305.18274v2](https://arxiv.org/html/2305.18274v2)
 
 <img width="775" height="403" alt="651cf446-ee01-4c01-8c27-146beedd4a3f" src="https://github.com/user-attachments/assets/32cd4b56-8fa7-448c-9e30-c9b8441f5d09" />
 <img width="775" height="403" alt="87c48aa0-4b91-4d53-be98-aad998d2a6c3" src="https://github.com/user-attachments/assets/b4396d3b-fffc-4862-bb61-d4c0960d5266" />
