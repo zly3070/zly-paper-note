@@ -1,3 +1,5 @@
+高保真视觉神经解码（High-Fidelity Visual Neural Decoding）
+
 把人脑变成模型   人脑的每一层切片类比成模型的每一层
 
 有一个想法是把眼动的信息算入计算
