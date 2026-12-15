@@ -1,3 +1,5 @@
+把人脑变成模型   人脑的每一层切片类比成模型的每一层
+
 有一个想法是把眼动的信息算入计算
 
 ## Brain Perception Decoder of Meta
