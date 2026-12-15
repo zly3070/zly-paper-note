@@ -1,3 +1,5 @@
+有一个想法是把眼动的信息算入计算
+
 ## Brain Perception Decoder of Meta
 
 VAE 大概是不好的，最近的都已经放弃了这一点。
