@@ -1,3 +1,6 @@
+<img width="373" height="731" alt="image" src="https://github.com/user-attachments/assets/32e604ba-05e6-4aec-add2-a92ead3c4d2a" />
+
+
 尝试使用世界模型来提取高层语义，有可能避免clip先验作弊 and 测试世界模型的理解能力
 
 高保真视觉神经解码（High-Fidelity Visual Neural Decoding）
