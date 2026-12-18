@@ -1,3 +1,5 @@
+尝试使用世界模型来提取高层语义，有可能避免clip先验作弊 and 测试世界模型的理解能力
+
 高保真视觉神经解码（High-Fidelity Visual Neural Decoding）
 
 把人脑变成模型   人脑的每一层切片类比成模型的每一层
