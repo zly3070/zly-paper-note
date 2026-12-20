@@ -2,6 +2,10 @@
 
 上图为在不同分辨率下加入不同等级的 ground truth 低频信息后在高层重建下的成果，可以看到，强大的上层语义在低分辨率、低低频忠实度的情况下仍然紧紧攒住了最终效果，只有当低频信息不断加入、分辨率逐渐提高后，低级的重建图才有可能将其纠正过来。
 
+<img width="3360" height="640" alt="image" src="https://github.com/user-attachments/assets/6412e96b-5b0e-4450-ac2f-2c63d3677c64" />
+
+并且在很大程度上仍依赖着上层语义的提取，如果 Clip get 不到这层意思，那么底层重建在详细也白搭
+
 <img width="373" height="731" alt="image" src="https://github.com/user-attachments/assets/32e604ba-05e6-4aec-add2-a92ead3c4d2a" />
 
 尝试使用世界模型来提取高层语义，有可能避免clip先验作弊 and 测试世界模型的理解能力
