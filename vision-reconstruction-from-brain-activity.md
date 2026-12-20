@@ -4,7 +4,7 @@
 
 <img width="3360" height="640" alt="image" src="https://github.com/user-attachments/assets/6412e96b-5b0e-4450-ac2f-2c63d3677c64" />
 
-并且在很大程度上仍依赖着上层语义的提取，如果 Clip get 不到这层意思，那么底层重建在详细也白搭
+并且在很大程度上仍依赖着上层语义的提取，如果 Clip get 不到这层意思，将其歪曲成了另一种语义，那么底层重建再详细也白搭
 
 <img width="373" height="731" alt="image" src="https://github.com/user-attachments/assets/32e604ba-05e6-4aec-add2-a92ead3c4d2a" />
 
