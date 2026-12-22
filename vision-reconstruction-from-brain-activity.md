@@ -1,3 +1,5 @@
+<img width="416" height="450" alt="image" src="https://github.com/user-attachments/assets/10656ed8-9500-4fe1-9d04-0d298afbbca5" />
+
 <img width="3360" height="640" alt="image" src="https://github.com/user-attachments/assets/bf7135e3-58ae-4452-a4bd-f4afdcd6592f" />
 
 上图为在不同分辨率下加入不同等级的 ground truth 低频信息后在高层重建下的成果，可以看到，强大的上层语义在低分辨率、低低频忠实度的情况下仍然紧紧攒住了最终效果，只有当低频信息不断加入、分辨率逐渐提高后，低级的重建图才有可能将其纠正过来。
